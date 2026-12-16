@@ -1,0 +1,27 @@
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: resolveai-db
+
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: resolveai
+      POSTGRES_PASSWORD: [REDACTED]
+      POSTGRES_DB: resolveai
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U resolveai -d resolveai"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:

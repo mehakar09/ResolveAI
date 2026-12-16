@@ -1,0 +1,51 @@
+id,ticket_number,customer_id,subject,description,category,priority,status,created_at
+1,TKT-00001,8,Request to return an item,Modi magni consequatur expedita. Sunt fuga culpa rerum. The customer is requesting assistance.,return,low,closed,2026-12-16 20:43:00
+2,TKT-00002,8,Order has not arrived,Nostrum voluptates omnis ab repellendus. Ut aut soluta eaque suscipit. The customer is requesting assistance.,delivery,low,resolved,2026-12-16 20:41:43
+3,TKT-00003,3,Received the wrong product,Earum non quaerat dignissimos. Magnam dolorum tenetur amet odio. The customer is requesting assistance.,product,medium,escalated,2026-12-16 20:39:21
+4,TKT-00004,16,Product arrived damaged,A quo odio. Cum ipsam provident natus beatae. The customer is requesting assistance.,product,medium,open,2026-12-16 20:42:53
+5,TKT-00005,19,Return pickup not scheduled,Molestias rerum nesciunt corporis. Aliquam facilis ut voluptas. The customer is requesting assistance.,return,medium,open,2026-12-16 20:37:20
+6,TKT-00006,14,Payment deducted but order not placed,Distinctio dolorum aut quod sunt illo. Quibusdam unde dolores cum reiciendis debitis impedit debitis. The customer is requesting assistance.,payment,low,escalated,2026-12-16 20:39:50
+7,TKT-00007,14,Delivery is delayed,Rem sint repellat eaque ratione autem. Similique dolore repellendus. The customer is requesting assistance.,delivery,urgent,resolved,2026-12-16 20:40:55
+8,TKT-00008,15,Payment failure,Esse recusandae dolorem ad deserunt eveniet. Vitae eius odit id. The customer is requesting assistance.,payment,low,closed,2026-12-16 20:41:34
+9,TKT-00009,2,Delivery is delayed,Vel beatae voluptas debitis vitae eaque. Nisi exercitationem ratione ipsa. The customer is requesting assistance.,delivery,high,escalated,2026-12-16 20:41:21
+10,TKT-00010,8,Order has not arrived,Harum nemo ducimus provident. Maxime rem porro. The customer is requesting assistance.,delivery,medium,open,2026-12-16 20:42:43
+11,TKT-00011,15,Request to return an item,Facilis architecto optio ex et. Quaerat error est illum. The customer is requesting assistance.,return,urgent,escalated,2026-12-16 20:40:26
+12,TKT-00012,9,Request for order refund,Mollitia deleniti pariatur fugit quibusdam. Nulla error molestias a. The customer is requesting assistance.,refund,medium,resolved,2026-12-16 20:39:26
+13,TKT-00013,15,Package marked delivered but not received,Inventore neque omnis iure ipsam. Maiores recusandae vero quasi omnis. The customer is requesting assistance.,delivery,low,closed,2026-12-16 20:39:25
+14,TKT-00014,18,Order has not arrived,Optio nulla at veritatis doloremque est rem. Ad doloribus labore sed. The customer is requesting assistance.,delivery,low,closed,2026-12-16 20:37:37
+15,TKT-00015,6,Request for order refund,Impedit occaecati deserunt possimus laudantium doloribus omnis. Tempora similique suscipit. The customer is requesting assistance.,refund,urgent,escalated,2026-12-16 20:40:37
+16,TKT-00016,7,Duplicate payment,Debitis vero maxime amet dolorum. Itaque reiciendis pariatur voluptates. The customer is requesting assistance.,payment,low,escalated,2026-12-16 20:42:04
+17,TKT-00017,13,Refund not received,Veniam tempora nostrum quaerat magnam rerum. Ipsum culpa similique ipsum quibusdam saepe eius. The customer is requesting assistance.,refund,urgent,closed,2026-12-16 20:41:26
+18,TKT-00018,15,Item is not working,Occaecati earum aspernatur enim earum eum molestiae. Corrupti fugit corrupti distinctio. The customer is requesting assistance.,product,urgent,escalated,2026-12-16 20:40:32
+19,TKT-00019,16,Request to return an item,Ex iure aperiam rerum harum quo. Sequi quisquam fugit. The customer is requesting assistance.,return,medium,resolved,2026-12-16 20:37:03
+20,TKT-00020,7,Product arrived damaged,Error harum tempora saepe modi quasi. Tempore laborum earum laborum harum pariatur reiciendis quam. The customer is requesting assistance.,product,low,escalated,2026-12-16 20:40:59
+21,TKT-00021,2,Product arrived damaged,Voluptatem modi tenetur nihil. Assumenda inventore sint. The customer is requesting assistance.,product,urgent,resolved,2026-12-16 20:38:33
+22,TKT-00022,17,Request to return an item,Ea eveniet iste. Quis fugit quibusdam rerum dolorum aspernatur. The customer is requesting assistance.,return,low,closed,2026-12-16 20:37:09
+23,TKT-00023,3,Request to return an item,Amet veritatis dolore architecto vero aliquam adipisci. Dicta accusantium corrupti commodi pariatur. The customer is requesting assistance.,return,low,resolved,2026-12-16 20:41:48
+24,TKT-00024,3,Return request rejected,Iure ducimus fuga non vitae. Quod cum est neque. The customer is requesting assistance.,return,medium,open,2026-12-16 20:39:39
+25,TKT-00025,4,Payment failure,Perspiciatis vero id quaerat asperiores porro occaecati. Possimus error placeat rem. The customer is requesting assistance.,payment,medium,resolved,2026-12-16 20:41:49
+26,TKT-00026,20,Request to return an item,Expedita incidunt fuga. Officia accusamus in laudantium inventore facere tempora. The customer is requesting assistance.,return,low,escalated,2026-12-16 20:40:55
+27,TKT-00027,19,Payment failure,Ipsa quasi vitae earum. Quo iure repudiandae nihil eum doloribus vel. The customer is requesting assistance.,payment,high,escalated,2026-12-16 20:39:22
+28,TKT-00028,7,Received the wrong product,Doloribus iure nostrum fugiat adipisci sed delectus. Explicabo ea eius nisi sunt. The customer is requesting assistance.,product,high,escalated,2026-12-16 20:41:44
+29,TKT-00029,9,Request for order refund,Maxime deleniti dolores. Laborum quidem porro officia laudantium recusandae. The customer is requesting assistance.,refund,medium,escalated,2026-12-16 20:37:47
+30,TKT-00030,15,Item is not working,Dolore porro esse neque labore. Exercitationem voluptatum mollitia explicabo iste esse dolorem. The customer is requesting assistance.,product,low,escalated,2026-12-16 20:38:38
+31,TKT-00031,15,Package marked delivered but not received,Blanditiis modi quis delectus dolor laborum. Voluptate minima eligendi aut deserunt dolorem debitis accusamus. The customer is requesting assistance.,delivery,low,resolved,2026-12-16 20:41:33
+32,TKT-00032,18,Order has not arrived,Earum voluptate mollitia possimus. Odit quidem aut accusamus. The customer is requesting assistance.,delivery,high,open,2026-12-16 20:39:25
+33,TKT-00033,12,Refund not received,Laboriosam exercitationem vitae dolorum similique beatae aperiam. Asperiores occaecati amet corrupti natus esse voluptatibus. The customer is requesting assistance.,refund,medium,closed,2026-12-16 20:38:00
+34,TKT-00034,10,Product arrived damaged,Quisquam non ratione dolorem minima ipsum ipsam. Voluptatibus esse numquam non qui veniam dignissimos distinctio. The customer is requesting assistance.,product,urgent,closed,2026-12-16 20:42:38
+35,TKT-00035,10,Return request rejected,Culpa cupiditate asperiores a. Porro iusto adipisci enim eligendi similique architecto. The customer is requesting assistance.,return,low,escalated,2026-12-16 20:38:59
+36,TKT-00036,10,Return request rejected,Ratione numquam optio ut incidunt. Dolore corrupti eaque consequuntur animi recusandae nisi. The customer is requesting assistance.,return,low,open,2026-12-16 20:41:51
+37,TKT-00037,9,Refund not received,Ipsa iusto esse illo earum. Laudantium aspernatur aliquam inventore eum dolorum at. The customer is requesting assistance.,refund,low,open,2026-12-16 20:42:45
+38,TKT-00038,5,Return pickup not scheduled,Nesciunt accusantium quisquam reprehenderit nemo quis cupiditate. Officiis totam delectus nesciunt odio laudantium at. The customer is requesting assistance.,return,high,resolved,2026-12-16 20:39:58
+39,TKT-00039,7,Return request rejected,Ex pariatur similique ex possimus enim. Repellendus mollitia iste et eum voluptas. The customer is requesting assistance.,return,high,escalated,2026-12-16 20:40:26
+40,TKT-00040,9,Refund amount is incorrect,Repudiandae a sit iure amet maxime numquam. Numquam quis dignissimos molestias unde ipsa praesentium. The customer is requesting assistance.,refund,urgent,escalated,2026-12-16 20:38:02
+41,TKT-00041,2,Product arrived damaged,Voluptate non dolores. Est accusamus illum dolore. The customer is requesting assistance.,product,urgent,escalated,2026-12-16 20:37:58
+42,TKT-00042,2,Product arrived damaged,Veniam officia culpa ut eos provident impedit. Voluptatem doloribus mollitia fugit ullam magni sunt. The customer is requesting assistance.,product,high,open,2026-12-16 20:37:35
+43,TKT-00043,9,Refund not received,Quo sequi excepturi ratione eaque. Eligendi error nesciunt. The customer is requesting assistance.,refund,urgent,resolved,2026-12-16 20:42:37
+44,TKT-00044,14,Return request rejected,Sint ipsum laborum ex quis fugiat ut. Voluptatem dolores fugit sequi illum. The customer is requesting assistance.,return,low,open,2026-12-16 20:39:42
+45,TKT-00045,3,Package marked delivered but not received,Provident repellat harum optio reprehenderit voluptatem libero. Commodi vitae ex. The customer is requesting assistance.,delivery,medium,escalated,2026-12-16 20:37:51
+46,TKT-00046,2,Return pickup not scheduled,Aut tenetur accusamus corporis sit voluptas. Iusto voluptas excepturi possimus. The customer is requesting assistance.,return,medium,closed,2026-12-16 20:42:32
+47,TKT-00047,5,Payment deducted but order not placed,Sequi sequi similique fugit. Occaecati suscipit laborum molestiae nulla doloremque. The customer is requesting assistance.,payment,high,resolved,2026-12-16 20:42:50
+48,TKT-00048,2,Item is not working,Voluptatum quia inventore atque odio. Ipsam possimus temporibus aliquid. The customer is requesting assistance.,product,medium,open,2026-12-16 20:37:28
+49,TKT-00049,4,Request for order refund,Facere inventore doloribus illum placeat. Cumque aspernatur sit nulla. The customer is requesting assistance.,refund,urgent,resolved,2026-12-16 20:39:03
+50,TKT-00050,5,Request to return an item,Totam corporis itaque ducimus ducimus ab rem. Perspiciatis culpa ipsam exercitationem nesciunt. The customer is requesting assistance.,return,medium,closed,2026-12-16 20:42:27

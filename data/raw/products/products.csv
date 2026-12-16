@@ -1,0 +1,16 @@
+id,sku,name,description,price,is_active
+1,SHOP-0001,Wireless Headphones,ShopSphere Wireless Headphones,10976,True
+2,SHOP-0002,Smart Watch,ShopSphere Smart Watch,2324,True
+3,SHOP-0003,Bluetooth Speaker,ShopSphere Bluetooth Speaker,909,True
+4,SHOP-0004,Laptop Stand,ShopSphere Laptop Stand,12649,True
+5,SHOP-0005,Mechanical Keyboard,ShopSphere Mechanical Keyboard,5006,True
+6,SHOP-0006,Wireless Mouse,ShopSphere Wireless Mouse,4512,True
+7,SHOP-0007,USB-C Hub,ShopSphere USB-C Hub,4157,True
+8,SHOP-0008,Power Bank,ShopSphere Power Bank,2786,True
+9,SHOP-0009,Webcam,ShopSphere Webcam,12566,True
+10,SHOP-0010,Monitor,ShopSphere Monitor,2179,True
+11,SHOP-0011,Phone Case,ShopSphere Phone Case,11587,True
+12,SHOP-0012,Fast Charger,ShopSphere Fast Charger,12635,True
+13,SHOP-0013,Tablet,ShopSphere Tablet,9435,True
+14,SHOP-0014,Gaming Mouse,ShopSphere Gaming Mouse,1924,True
+15,SHOP-0015,Laptop Backpack,ShopSphere Laptop Backpack,10174,True

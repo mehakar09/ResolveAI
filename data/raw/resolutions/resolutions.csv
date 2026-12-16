@@ -1,0 +1,41 @@
+id,ticket_id,resolution_text,resolution_status,resolved_by,created_at
+1,12,Refund request reviewed and processed according to policy.,resolved,Support Agent 2,2026-10-31 15:13:00.717424+00:00
+2,27,Payment transaction checked and payment status verified.,escalated,Support Agent 2,2026-12-06 15:13:00.717424+00:00
+3,2,Delivery investigation initiated. Tracking details reviewed.,resolved,Senior Support Agent,2026-08-26 15:13:00.717424+00:00
+4,50,Return request reviewed against the return policy.,rejected,Senior Support Agent,2026-09-26 15:13:00.717424+00:00
+5,22,Return request reviewed against the return policy.,rejected,Senior Support Agent,2026-08-07 15:13:00.717424+00:00
+6,49,Refund request reviewed and processed according to policy.,resolved,Support Agent 2,2026-07-21 15:13:00.717424+00:00
+7,43,Refund request reviewed and processed according to policy.,resolved,Support Agent 2,2026-12-04 15:13:00.717424+00:00
+8,16,Payment transaction checked and payment status verified.,escalated,Support Agent 2,2026-12-15 15:13:00.717424+00:00
+9,18,Product issue reviewed. Replacement eligibility checked.,escalated,Senior Support Agent,2026-06-23 15:13:00.717424+00:00
+10,11,Return request reviewed against the return policy.,escalated,Senior Support Agent,2026-06-27 15:13:00.717424+00:00
+11,7,Delivery investigation initiated. Tracking details reviewed.,resolved,Support Agent 2,2026-08-27 15:13:00.717424+00:00
+12,25,Payment transaction checked and payment status verified.,resolved,Senior Support Agent,2026-09-22 15:13:00.717424+00:00
+13,3,Product issue reviewed. Replacement eligibility checked.,escalated,Support Agent 2,2026-06-29 15:13:00.717424+00:00
+14,31,Delivery investigation initiated. Tracking details reviewed.,resolved,Senior Support Agent,2026-09-30 15:13:00.717424+00:00
+15,15,Refund request reviewed and processed according to policy.,escalated,Support Agent 2,2026-06-28 15:13:00.717424+00:00
+16,13,Delivery investigation initiated. Tracking details reviewed.,rejected,Support Agent 2,2026-09-03 15:13:00.717424+00:00
+17,30,Product issue reviewed. Replacement eligibility checked.,escalated,Support Agent 2,2026-07-27 15:13:00.717424+00:00
+18,23,Return request reviewed against the return policy.,resolved,Support Agent 1,2026-08-30 15:13:00.717424+00:00
+19,20,Product issue reviewed. Replacement eligibility checked.,escalated,Support Agent 2,2026-06-25 15:13:00.717424+00:00
+20,45,Delivery investigation initiated. Tracking details reviewed.,escalated,Support Agent 1,2026-07-11 15:13:00.717424+00:00
+21,26,Return request reviewed against the return policy.,escalated,Support Agent 2,2026-09-03 15:13:00.717424+00:00
+22,28,Product issue reviewed. Replacement eligibility checked.,escalated,Support Agent 1,2026-09-29 15:13:00.717424+00:00
+23,8,Payment transaction checked and payment status verified.,rejected,Support Agent 1,2026-08-27 15:13:00.717424+00:00
+24,29,Refund request reviewed and processed according to policy.,escalated,Senior Support Agent,2026-07-01 15:13:00.717424+00:00
+25,1,Return request reviewed against the return policy.,rejected,Support Agent 2,2026-08-24 15:13:00.717424+00:00
+26,46,Return request reviewed against the return policy.,rejected,Senior Support Agent,2026-10-22 15:13:00.717424+00:00
+27,40,Refund request reviewed and processed according to policy.,escalated,Support Agent 2,2026-11-02 15:13:00.717424+00:00
+28,35,Return request reviewed against the return policy.,escalated,Support Agent 1,2026-10-04 15:13:00.717424+00:00
+29,41,Product issue reviewed. Replacement eligibility checked.,escalated,Senior Support Agent,2026-07-06 15:13:00.717424+00:00
+30,9,Delivery investigation initiated. Tracking details reviewed.,escalated,Support Agent 2,2026-11-22 15:13:00.717424+00:00
+31,38,Return request reviewed against the return policy.,resolved,Senior Support Agent,2026-09-27 15:13:00.717424+00:00
+32,21,Product issue reviewed. Replacement eligibility checked.,resolved,Support Agent 1,2026-11-08 15:13:00.717424+00:00
+33,47,Payment transaction checked and payment status verified.,resolved,Support Agent 1,2026-10-14 15:13:00.717424+00:00
+34,17,Refund request reviewed and processed according to policy.,rejected,Senior Support Agent,2026-11-27 15:13:00.717424+00:00
+35,33,Refund request reviewed and processed according to policy.,rejected,Support Agent 2,2026-07-07 15:13:00.717424+00:00
+36,39,Return request reviewed against the return policy.,escalated,Support Agent 1,2026-06-20 15:13:00.717424+00:00
+37,14,Delivery investigation initiated. Tracking details reviewed.,rejected,Support Agent 2,2026-09-04 15:13:00.717424+00:00
+38,19,Return request reviewed against the return policy.,resolved,Support Agent 1,2026-07-01 15:13:00.717424+00:00
+39,6,Payment transaction checked and payment status verified.,escalated,Support Agent 1,2026-11-18 15:13:00.717424+00:00
+40,34,Product issue reviewed. Replacement eligibility checked.,rejected,Support Agent 1,2026-10-31 15:13:00.717424+00:00
